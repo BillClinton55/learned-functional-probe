@@ -47,6 +47,8 @@ picture. [`docs/methods.md`](docs/methods.md) defines every quantity.
 None of this contradicts what the authors claim. They report ground-state energies and densities of equilibrium organic
 molecules, and their paper names the limits of that scope. The network was trained on energies and slopes, at Kohn-Sham
 densities of randomly perturbed potentials. Curvatures and responses were never a training target.
+A [later paper](https://arxiv.org/abs/2604.20458) by two of the authors defines functionals only by where the density
+optimisation ends, not by fidelity to the physical functional.
 
 ![Stiffness of the density modes of ethanol: exact, network and Thomas-Fermi](figures/curvature.png)
 
@@ -171,6 +173,8 @@ AI assistant (Claude, by Anthropic).
   [arXiv:2503.00443](https://arxiv.org/abs/2503.00443). Code:
   [sciai-lab/structures25](https://github.com/sciai-lab/structures25) (LGPL-3.0);
   [checkpoints](https://huggingface.co/sciai-lab/structures25) on Hugging Face (CC0).
+- R. Remme, F. A. Hamprecht, *Surrogate Functionals for Machine-Learned Orbital-Free Density Functional Theory* (2026),
+  [arXiv:2604.20458](https://arxiv.org/abs/2604.20458). The later paper mentioned above.
 - H. Zhang et al., *Overcoming the barrier of orbital-free density functional theory for molecular systems using deep
   learning*, Nat. Comput. Sci. **4**, 210 (2024),
   [doi:10.1038/s43588-024-00605-8](https://doi.org/10.1038/s43588-024-00605-8). The network's atomic reference table
