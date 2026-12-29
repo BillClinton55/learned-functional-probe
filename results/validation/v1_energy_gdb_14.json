@@ -1,0 +1,31 @@
+{
+ "title": "V1 energy [gdb_14]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "density optimisation converged",
+   "passed": true,
+   "detail": "converged = True"
+  },
+  {
+   "check": "energy at the network's own ground state",
+   "passed": true,
+   "detail": "error +1.473 mHa"
+  },
+  {
+   "check": "energy at the fitted Kohn-Sham density",
+   "passed": true,
+   "detail": "error +1.536 mHa"
+  },
+  {
+   "check": "electrons in the fitted density",
+   "passed": true,
+   "detail": "25.99904 against 26"
+  }
+ ],
+ "numbers": {
+  "kohn_sham_total_energy_Ha": -154.8440396016732,
+  "error_at_own_ground_state_mHa": 1.4728914984800667,
+  "error_at_kohn_sham_density_mHa": 1.5362520781820876
+ }
+}

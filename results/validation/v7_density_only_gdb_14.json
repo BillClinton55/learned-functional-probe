@@ -1,0 +1,175 @@
+{
+ "title": "V7 density only [gdb_14]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "Part A: the same molecule rebuilt, rotated or reordered gives the same network energy",
+   "passed": true,
+   "detail": "rebuilt: network +0.0000 mHa (Kohn-Sham itself -0.0000); rotated and shifted 1: network -0.0137 mHa (Kohn-Sham itself -0.0017); rotated and shifted 2: network +0.0142 mHa (Kohn-Sham itself +0.0008); atoms in reverse order: network +0.0000 mHa (Kohn-Sham itself -0.0000)"
+  },
+  {
+   "check": "Part B: the two inputs describe the same density",
+   "passed": true,
+   "detail": "largest density difference on the grid 0.0e+00, largest Hartree change 0.0e+00 mHa"
+  },
+  {
+   "check": "Part B, CLAIM: the network's energy changes although the density is identical",
+   "passed": true,
+   "detail": "0.05 bohr: H3 on C0: -8.80 mHa (fitted without it), -9.30 mHa (coefficients deleted); H6 on C1: -4.29 mHa (fitted without it), -4.14 mHa (coefficients deleted); H8 on O2: +0.04 mHa (fitted without it), -0.97 mHa (coefficients deleted)"
+  }
+ ],
+ "numbers": {
+  "part_a_changes_mHa": {
+   "rebuilt": [
+    3.694822225952521e-10,
+    -5.684341886080801e-10
+   ],
+   "rotated and shifted 1": [
+    -0.013733586143871435,
+    -0.0017394427231920417
+   ],
+   "rotated and shifted 2": [
+    0.01422560225705638,
+    0.0007726169428678986
+   ],
+   "atoms in reverse order": [
+    4.263256414560601e-10,
+    -2.842170943040401e-10
+   ]
+  },
+  "part_b": [
+   {
+    "atom": "H3 on C0",
+    "density": "fitted without it",
+    "step_bohr": 0.02,
+    "network_change_mHa": -2.9194200615165755,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.993229642192233
+   },
+   {
+    "atom": "H3 on C0",
+    "density": "coefficients deleted",
+    "step_bohr": 0.02,
+    "network_change_mHa": -4.08284561194705,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.049506464476387
+   },
+   {
+    "atom": "H3 on C0",
+    "density": "fitted without it",
+    "step_bohr": 0.05,
+    "network_change_mHa": -8.801222467553771,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.993229642192233
+   },
+   {
+    "atom": "H3 on C0",
+    "density": "coefficients deleted",
+    "step_bohr": 0.05,
+    "network_change_mHa": -9.304346784119844,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.049506464476387
+   },
+   {
+    "atom": "H6 on C1",
+    "density": "fitted without it",
+    "step_bohr": 0.02,
+    "network_change_mHa": -1.6110567804332732,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.995575867714585
+   },
+   {
+    "atom": "H6 on C1",
+    "density": "coefficients deleted",
+    "step_bohr": 0.02,
+    "network_change_mHa": -1.7018935916723876,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.002627627412824
+   },
+   {
+    "atom": "H6 on C1",
+    "density": "fitted without it",
+    "step_bohr": 0.05,
+    "network_change_mHa": -4.292041028861604,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.995575867714585
+   },
+   {
+    "atom": "H6 on C1",
+    "density": "coefficients deleted",
+    "step_bohr": 0.05,
+    "network_change_mHa": -4.144315030657708,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.002627627412824
+   },
+   {
+    "atom": "H8 on O2",
+    "density": "fitted without it",
+    "step_bohr": 0.02,
+    "network_change_mHa": 0.04117319940633024,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.991009062199844
+   },
+   {
+    "atom": "H8 on O2",
+    "density": "coefficients deleted",
+    "step_bohr": 0.02,
+    "network_change_mHa": -0.37158398768610823,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 24.964305006326853
+   },
+   {
+    "atom": "H8 on O2",
+    "density": "fitted without it",
+    "step_bohr": 0.05,
+    "network_change_mHa": 0.03559140577635844,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 25.991009062199844
+   },
+   {
+    "atom": "H8 on O2",
+    "density": "coefficients deleted",
+    "step_bohr": 0.05,
+    "network_change_mHa": -0.9672813499719268,
+    "largest_density_difference": 0.0,
+    "hartree_change_mHa": 0.0,
+    "electron_change": 0.0,
+    "tf_xc_change_mHa": 0.0,
+    "electrons": 24.964305006326853
+   }
+  ]
+ }
+}

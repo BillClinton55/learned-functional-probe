@@ -1,0 +1,86 @@
+[
+ {
+  "molecule": "gdb_1",
+  "name": "methane",
+  "split_rebuilt": "training",
+  "errors_mHa": [
+   1.0546645849842662,
+   10.32762612791771,
+   -0.17212773659025515,
+   -5.427368089996776
+  ],
+  "spread_mHa": 15.754994217914486
+ },
+ {
+  "molecule": "gdb_2",
+  "name": "ammonia",
+  "split_rebuilt": "test",
+  "errors_mHa": [
+   85.10496877893559,
+   82.81049170616939,
+   73.6591283087904,
+   80.14007627132003
+  ],
+  "spread_mHa": 11.445840470145185
+ },
+ {
+  "molecule": "gdb_3",
+  "name": "water",
+  "split_rebuilt": "training",
+  "errors_mHa": [
+   -7.4303118487080155,
+   -2.27037446032341,
+   -1.9803730924650154,
+   -3.182230922391227
+  ],
+  "spread_mHa": 5.449938756243
+ },
+ {
+  "molecule": "gdb_6",
+  "name": "formaldehyde",
+  "split_rebuilt": "training",
+  "errors_mHa": [
+   -0.8964838931433405,
+   -10.486103313780859,
+   -5.6127013543800786,
+   -2.8097110660496583
+  ],
+  "spread_mHa": 9.589619420637518
+ },
+ {
+  "molecule": "gdb_7",
+  "name": "ethane",
+  "split_rebuilt": "training",
+  "errors_mHa": [
+   -1.7220014679537599,
+   -1.0230387784133654,
+   -1.0746680484601256,
+   -1.645463089232635
+  ],
+  "spread_mHa": 0.6989626895403944
+ },
+ {
+  "molecule": "gdb_8",
+  "name": "methanol",
+  "split_rebuilt": "test",
+  "errors_mHa": [
+   15.428710300568582,
+   12.394442616482593,
+   16.346935745843894,
+   11.164940016584524
+  ],
+  "spread_mHa": 5.18199572925937
+ },
+ {
+  "molecule": "gdb_14",
+  "name": "ethanol (control)",
+  "split_rebuilt": "training",
+  "errors_mHa": [
+   1.5362520776704969,
+   1.5362520776704969,
+   1.5362520776704969,
+   1.5362520776704969
+  ],
+  "spread_mHa": 0.0
+ }
+]

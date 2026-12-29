@@ -1,0 +1,161 @@
+{
+ "title": "V4 second derivative [gdb_14]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "network explains more than 90% of the exact kinetic Hessian on the 50 softest modes, in both pictures",
+   "passed": true,
+   "detail": "relative error 10% and 23% (90% explained is a 32% error); featureless matrix 39% and 50%; softest direction 0.53 of the exact stiffness"
+  },
+  {
+   "check": "control: Thomas-Fermi does not",
+   "passed": true,
+   "detail": "relative error 41% and 96%"
+  },
+  {
+   "check": "direct test: curvature along real density changes",
+   "passed": true,
+   "detail": "network + Hartree / exact: 0.908, 0.923, 0.953; network's own part: 0.714, 0.702, 0.922"
+  }
+ ],
+ "numbers": {
+  "bands_exact_network_thomas_fermi": [
+   [
+    5.861690813792807,
+    0.9186295640360844,
+    0.8998736562539289
+   ],
+   [
+    13.710849306791967,
+    0.9147625349095656,
+    0.3987933945054405
+   ],
+   [
+    27.21792609671901,
+    0.8436788059187745,
+    0.20034723795350884
+   ],
+   [
+    53.252670097210654,
+    0.7006267946585164,
+    0.12148915358950654
+   ],
+   [
+    135.9160927769683,
+    0.47030000338965067,
+    0.056628639635488594
+   ],
+   [
+    431.30066082668014,
+    0.16336484322869932,
+    0.018756443004042743
+   ],
+   [
+    1367.9382138093854,
+    0.04492560732467779,
+    0.005862500927910563
+   ],
+   [
+    6382.295334317345,
+    0.0075117723299342656,
+    0.0013134842024068276
+   ],
+   [
+    32526.471042465186,
+    0.0024289628295863777,
+    0.00017833960428199398
+   ],
+   [
+    1061733.7368772961,
+    2.1225031895122944e-05,
+    3.4913802383424917e-06
+   ]
+  ],
+  "relative_errors": {
+   "10": {
+    "network": [
+     0.10403863326575813,
+     0.17772189697175678
+    ],
+    "Thomas-Fermi": [
+     0.4340276219908219,
+     0.3751008465427874
+    ],
+    "featureless matrix": [
+     0.17738545291176472,
+     0.24773862133870414
+    ]
+   },
+   "25": {
+    "network": [
+     0.15563779373168485,
+     0.23030564849140986
+    ],
+    "Thomas-Fermi": [
+     0.38235731855556004,
+     0.9816615939760153
+    ],
+    "featureless matrix": [
+     0.32154164783677525,
+     0.3886155592796592
+    ]
+   },
+   "50": {
+    "network": [
+     0.10270258457718089,
+     0.23334137605847377
+    ],
+    "Thomas-Fermi": [
+     0.41128152801972695,
+     0.9598645138378237
+    ],
+    "featureless matrix": [
+     0.38798748829999957,
+     0.4971187927049084
+    ]
+   },
+   "100": {
+    "network": [
+     0.13754874165717593,
+     0.23360519011791975
+    ],
+    "Thomas-Fermi": [
+     0.7185869769374317,
+     1.401025158121413
+    ],
+    "featureless matrix": [
+     0.5013724675097058,
+     0.6441473886030966
+    ]
+   }
+  },
+  "ratio_along_directions": {
+   "lowest": 0.5341473863928777,
+   "median": 0.9338946302215765,
+   "highest": 1.0053697931077332
+  },
+  "direct_test": [
+   {
+    "probe": "bump on C0",
+    "with_hartree": 0.9080934556154916,
+    "network_part": 0.7144106398772214,
+    "thomas_fermi_part": 1.7115171203256332,
+    "vector_equation_residual": 0.2914005214482129
+   },
+   {
+    "probe": "bump on O2",
+    "with_hartree": 0.923473746579554,
+    "network_part": 0.7022041359404578,
+    "thomas_fermi_part": 2.6380390146376205,
+    "vector_equation_residual": 0.3135443341322773
+   },
+   {
+    "probe": "bump between the first two heavy atoms",
+    "with_hartree": 0.9525512921671793,
+    "network_part": 0.922288261462113,
+    "thomas_fermi_part": 0.628919296052007,
+    "vector_equation_residual": 0.16939355598772288
+   }
+  ]
+ }
+}

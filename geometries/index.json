@@ -1,0 +1,233 @@
+{
+ "gdb_11": {
+  "smiles": "CC=O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 7,
+  "heavy_atoms": 3
+ },
+ "gdb_12": {
+  "smiles": "NC=O",
+  "set": "first",
+  "split_rebuilt": "validation",
+  "atoms": 6,
+  "heavy_atoms": 3
+ },
+ "gdb_13": {
+  "smiles": "CCC",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 11,
+  "heavy_atoms": 3
+ },
+ "gdb_14": {
+  "smiles": "CCO",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 9,
+  "heavy_atoms": 3
+ },
+ "gdb_15": {
+  "smiles": "COC",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 9,
+  "heavy_atoms": 3
+ },
+ "gdb_16": {
+  "smiles": "C1CC1",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 9,
+  "heavy_atoms": 3
+ },
+ "gdb_17": {
+  "smiles": "C1CO1",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 7,
+  "heavy_atoms": 3
+ },
+ "gdb_18": {
+  "smiles": "CC(C)=O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 10,
+  "heavy_atoms": 4
+ },
+ "gdb_19": {
+  "smiles": "CC(N)=O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 9,
+  "heavy_atoms": 4
+ },
+ "gdb_20": {
+  "smiles": "NC(N)=O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 8,
+  "heavy_atoms": 4
+ },
+ "gdb_21": {
+  "smiles": "CC(C)C",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 14,
+  "heavy_atoms": 4
+ },
+ "gdb_22": {
+  "smiles": "CC(C)O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 12,
+  "heavy_atoms": 4
+ },
+ "gdb_28": {
+  "smiles": "O=CC=O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 6,
+  "heavy_atoms": 4
+ },
+ "gdb_35": {
+  "smiles": "CCC=O",
+  "set": "first",
+  "split_rebuilt": "validation",
+  "atoms": 10,
+  "heavy_atoms": 4
+ },
+ "gdb_36": {
+  "smiles": "CNC=O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 9,
+  "heavy_atoms": 4
+ },
+ "gdb_37": {
+  "smiles": "COC=O",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 8,
+  "heavy_atoms": 4
+ },
+ "gdb_38": {
+  "smiles": "O=CCO",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 8,
+  "heavy_atoms": 4
+ },
+ "gdb_39": {
+  "smiles": "CCCC",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 14,
+  "heavy_atoms": 4
+ },
+ "gdb_40": {
+  "smiles": "CCCO",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 12,
+  "heavy_atoms": 4
+ },
+ "gdb_41": {
+  "smiles": "CCOC",
+  "set": "first",
+  "split_rebuilt": "validation",
+  "atoms": 12,
+  "heavy_atoms": 4
+ },
+ "gdb_42": {
+  "smiles": "OCCO",
+  "set": "first",
+  "split_rebuilt": "training",
+  "atoms": 10,
+  "heavy_atoms": 4
+ },
+ "gdb_69": {
+  "smiles": "CC(O)C=O",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 11,
+  "heavy_atoms": 5
+ },
+ "gdb_128": {
+  "smiles": "CCCC=O",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 13,
+  "heavy_atoms": 5
+ },
+ "gdb_129": {
+  "smiles": "CCNC=O",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 12,
+  "heavy_atoms": 5
+ },
+ "gdb_138": {
+  "smiles": "OCCCO",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 13,
+  "heavy_atoms": 5
+ },
+ "gdb_151": {
+  "smiles": "CCN1CC1",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 14,
+  "heavy_atoms": 5
+ },
+ "gdb_155": {
+  "smiles": "OCC1CO1",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 11,
+  "heavy_atoms": 5
+ },
+ "gdb_156": {
+  "smiles": "C1=CCCC1",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 13,
+  "heavy_atoms": 5
+ },
+ "gdb_177": {
+  "smiles": "n1nnon1",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 5,
+  "heavy_atoms": 5
+ },
+ "gdb_210": {
+  "smiles": "Oc1c[nH]cn1",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 10,
+  "heavy_atoms": 6
+ },
+ "gdb_249": {
+  "smiles": "[H]N=COC(N)=O",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 10,
+  "heavy_atoms": 6
+ },
+ "gdb_255": {
+  "smiles": "CC(C)CC=O",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 16,
+  "heavy_atoms": 6
+ },
+ "gdb_260": {
+  "smiles": "CC(=O)CCO",
+  "set": "held_out",
+  "split_rebuilt": "test",
+  "atoms": 14,
+  "heavy_atoms": 6
+ }
+}

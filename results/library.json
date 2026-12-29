@@ -1,0 +1,1025 @@
+{
+ "molecules": [
+  "gdb_11",
+  "gdb_12",
+  "gdb_13",
+  "gdb_14",
+  "gdb_15",
+  "gdb_16",
+  "gdb_17",
+  "gdb_18",
+  "gdb_19",
+  "gdb_20",
+  "gdb_21",
+  "gdb_22",
+  "gdb_28",
+  "gdb_35",
+  "gdb_36",
+  "gdb_37",
+  "gdb_38",
+  "gdb_39",
+  "gdb_40",
+  "gdb_41",
+  "gdb_42",
+  "gdb_69",
+  "gdb_128",
+  "gdb_129",
+  "gdb_138",
+  "gdb_151",
+  "gdb_155",
+  "gdb_156",
+  "gdb_177",
+  "gdb_210",
+  "gdb_249",
+  "gdb_255",
+  "gdb_260"
+ ],
+ "atoms": 342,
+ "likeness_per_element": {
+  "C": {
+   "learned": {
+    "same_kind": 0.6049327482283312,
+    "different_kind": -0.0003129342894022251,
+    "pairs": [
+     501,
+     3407
+    ]
+   },
+   "shape": {
+    "same_kind": 0.9639638403498978,
+    "different_kind": 0.9273484593892316,
+    "pairs": [
+     501,
+     3407
+    ]
+   },
+   "needed": {
+    "same_kind": 0.605768823473279,
+    "different_kind": 7.789809202144354e-05,
+    "pairs": [
+     501,
+     3407
+    ]
+   }
+  },
+  "H": {
+   "learned": {
+    "same_kind": 0.7888839583979678,
+    "different_kind": 0.6905144991929331,
+    "pairs": [
+     3353,
+     16145
+    ]
+   },
+   "shape": {
+    "same_kind": 0.8057291263309395,
+    "different_kind": 0.768241479922023,
+    "pairs": [
+     3353,
+     16145
+    ]
+   },
+   "needed": {
+    "same_kind": 0.7867058259625208,
+    "different_kind": 0.6916094972340111,
+    "pairs": [
+     3353,
+     16145
+    ]
+   }
+  },
+  "N": {
+   "learned": {
+    "same_kind": 0.7868510123173665,
+    "different_kind": 0.02714202816183517,
+    "pairs": [
+     12,
+     84
+    ]
+   },
+   "shape": {
+    "same_kind": 0.9840817267614184,
+    "different_kind": 0.8781466991984963,
+    "pairs": [
+     12,
+     84
+    ]
+   },
+   "needed": {
+    "same_kind": 0.7874386757328931,
+    "different_kind": 0.026122054526679303,
+    "pairs": [
+     12,
+     84
+    ]
+   }
+  },
+  "O": {
+   "learned": {
+    "same_kind": 0.7366128446420036,
+    "different_kind": -0.22937669924282064,
+    "pairs": [
+     214,
+     407
+    ]
+   },
+   "shape": {
+    "same_kind": 0.9828283444698067,
+    "different_kind": 0.932969971944801,
+    "pairs": [
+     214,
+     407
+    ]
+   },
+   "needed": {
+    "same_kind": 0.7366716370304593,
+    "different_kind": -0.22935272741817797,
+    "pairs": [
+     214,
+     407
+    ]
+   }
+  }
+ },
+ "likeness_per_kind": {
+  "C[CHHH]": {
+   "learned": {
+    "mean": 0.6624268420513506,
+    "lowest": -0.028404202843831806,
+    "pairs": 268
+   },
+   "shape": {
+    "mean": 0.9556661051875999,
+    "lowest": 0.8465361893134593,
+    "pairs": 268
+   },
+   "needed": {
+    "mean": 0.6630776417055156,
+    "lowest": -0.02475200656937819,
+    "pairs": 268
+   },
+   "atoms": 24,
+   "molecules": 17
+  },
+  "C[CHO]": {
+   "learned": {
+    "mean": 0.9671050811059388,
+    "lowest": 0.9189164370634505,
+    "pairs": 27
+   },
+   "shape": {
+    "mean": 0.9818908838618533,
+    "lowest": 0.9506448427648462,
+    "pairs": 27
+   },
+   "needed": {
+    "mean": 0.9678974367421497,
+    "lowest": 0.9201353492762537,
+    "pairs": 27
+   },
+   "atoms": 8,
+   "molecules": 7
+  },
+  "C[HNO]": {
+   "learned": {
+    "mean": 0.8781609410296917,
+    "lowest": 0.7449806475998418,
+    "pairs": 6
+   },
+   "shape": {
+    "mean": 0.9805382656879312,
+    "lowest": 0.9600398133679785,
+    "pairs": 6
+   },
+   "needed": {
+    "mean": 0.8776299943556278,
+    "lowest": 0.7426572889361511,
+    "pairs": 6
+   },
+   "atoms": 4,
+   "molecules": 4
+  },
+  "C[CCHH]": {
+   "learned": {
+    "mean": 0.5317398337732222,
+    "lowest": -0.33039199842003014,
+    "pairs": 112
+   },
+   "shape": {
+    "mean": 0.972049605959713,
+    "lowest": 0.9331738723495876,
+    "pairs": 112
+   },
+   "needed": {
+    "mean": 0.5325036045437885,
+    "lowest": -0.33299907044786425,
+    "pairs": 112
+   },
+   "atoms": 16,
+   "molecules": 10
+  },
+  "C[CHHO]": {
+   "learned": {
+    "mean": 0.3801019613142656,
+    "lowest": -0.35280891383240615,
+    "pairs": 74
+   },
+   "shape": {
+    "mean": 0.9766651503700374,
+    "lowest": 0.932154703573537,
+    "pairs": 74
+   },
+   "needed": {
+    "mean": 0.3817166511612134,
+    "lowest": -0.3469418743990766,
+    "pairs": 74
+   },
+   "atoms": 13,
+   "molecules": 9
+  },
+  "C[HHHO]": {
+   "learned": {
+    "mean": 0.49287645125288926,
+    "lowest": 0.15186186485669972,
+    "pairs": 5
+   },
+   "shape": {
+    "mean": 0.9127266143662494,
+    "lowest": 0.8518039493345572,
+    "pairs": 5
+   },
+   "needed": {
+    "mean": 0.4938828194815567,
+    "lowest": 0.15182331197569857,
+    "pairs": 5
+   },
+   "atoms": 4,
+   "molecules": 3
+  },
+  "C[CCO]": {
+   "learned": {
+    "mean": 0.992124387544644,
+    "lowest": 0.992124387544644,
+    "pairs": 1
+   },
+   "shape": {
+    "mean": 0.9971566609365364,
+    "lowest": 0.9971566609365364,
+    "pairs": 1
+   },
+   "needed": {
+    "mean": 0.992680613579106,
+    "lowest": 0.992680613579106,
+    "pairs": 1
+   },
+   "atoms": 2,
+   "molecules": 2
+  },
+  "C[CNO]": {
+   "learned": {
+    "mean": 0.8184178606990131,
+    "lowest": 0.8184178606990131,
+    "pairs": 1
+   },
+   "shape": {
+    "mean": 0.9834260153680202,
+    "lowest": 0.9834260153680202,
+    "pairs": 1
+   },
+   "needed": {
+    "mean": 0.8208164168277262,
+    "lowest": 0.8208164168277262,
+    "pairs": 1
+   },
+   "atoms": 2,
+   "molecules": 2
+  },
+  "C[CCCH]": {
+   "learned": {
+    "mean": 0.9929246966158071,
+    "lowest": 0.9929246966158071,
+    "pairs": 1
+   },
+   "shape": {
+    "mean": 0.9971692702639293,
+    "lowest": 0.9971692702639293,
+    "pairs": 1
+   },
+   "needed": {
+    "mean": 0.9934617533304717,
+    "lowest": 0.9934617533304717,
+    "pairs": 1
+   },
+   "atoms": 2,
+   "molecules": 2
+  },
+  "C[CCHO]": {
+   "learned": {
+    "mean": 0.2631922795707094,
+    "lowest": -0.03030969342816264,
+    "pairs": 3
+   },
+   "shape": {
+    "mean": 0.9785008521541614,
+    "lowest": 0.9679885699834204,
+    "pairs": 3
+   },
+   "needed": {
+    "mean": 0.264491743878705,
+    "lowest": -0.027407976901243327,
+    "pairs": 3
+   },
+   "atoms": 3,
+   "molecules": 3
+  },
+  "C[CHHN]": {
+   "learned": {
+    "mean": 0.14009259896698034,
+    "lowest": -0.21356043563355567,
+    "pairs": 3
+   },
+   "shape": {
+    "mean": 0.9378065989638621,
+    "lowest": 0.9267683120790882,
+    "pairs": 3
+   },
+   "needed": {
+    "mean": 0.14302593908248684,
+    "lowest": -0.21398284393483247,
+    "pairs": 3
+   },
+   "atoms": 4,
+   "molecules": 2
+  },
+  "H on C[CHHH]": {
+   "learned": {
+    "mean": 0.7868428088171956,
+    "lowest": -0.46646765153287073,
+    "pairs": 2412
+   },
+   "shape": {
+    "mean": 0.7969223481703848,
+    "lowest": -0.4171637321279979,
+    "pairs": 2412
+   },
+   "needed": {
+    "mean": 0.783085299070198,
+    "lowest": -0.5462120512770055,
+    "pairs": 2412
+   },
+   "atoms": 72,
+   "molecules": 17
+  },
+  "H on C[CHO]": {
+   "learned": {
+    "mean": 0.7659585207259376,
+    "lowest": 0.3896298490573851,
+    "pairs": 27
+   },
+   "shape": {
+    "mean": 0.7743313000244085,
+    "lowest": 0.3970313623419406,
+    "pairs": 27
+   },
+   "needed": {
+    "mean": 0.7573578853182885,
+    "lowest": 0.3473497849275309,
+    "pairs": 27
+   },
+   "atoms": 8,
+   "molecules": 7
+  },
+  "H on N[CHH]": {
+   "learned": {
+    "mean": 0.9919962768630829,
+    "lowest": 0.9808932135222125,
+    "pairs": 36
+   },
+   "shape": {
+    "mean": 0.9964448623915884,
+    "lowest": 0.9904471931658825,
+    "pairs": 36
+   },
+   "needed": {
+    "mean": 0.9934218883872027,
+    "lowest": 0.9865720622287503,
+    "pairs": 36
+   },
+   "atoms": 10,
+   "molecules": 4
+  },
+  "H on C[HNO]": {
+   "learned": {
+    "mean": 0.6493083950728985,
+    "lowest": 0.17363030489652642,
+    "pairs": 6
+   },
+   "shape": {
+    "mean": 0.6650802877579247,
+    "lowest": 0.20294632254921025,
+    "pairs": 6
+   },
+   "needed": {
+    "mean": 0.6420949518625777,
+    "lowest": 0.1499712665869127,
+    "pairs": 6
+   },
+   "atoms": 4,
+   "molecules": 4
+  },
+  "H on C[CCHH]": {
+   "learned": {
+    "mean": 0.6753649157668923,
+    "lowest": -0.6395423071750852,
+    "pairs": 448
+   },
+   "shape": {
+    "mean": 0.726415021575912,
+    "lowest": -0.5006088698547038,
+    "pairs": 448
+   },
+   "needed": {
+    "mean": 0.6771707502997415,
+    "lowest": -0.663487770041832,
+    "pairs": 448
+   },
+   "atoms": 32,
+   "molecules": 10
+  },
+  "H on C[CHHO]": {
+   "learned": {
+    "mean": 0.8996364980036039,
+    "lowest": 0.47875551230798713,
+    "pairs": 296
+   },
+   "shape": {
+    "mean": 0.9237862937956743,
+    "lowest": 0.5633722691791293,
+    "pairs": 296
+   },
+   "needed": {
+    "mean": 0.900641049865565,
+    "lowest": 0.5024796188903569,
+    "pairs": 296
+   },
+   "atoms": 26,
+   "molecules": 9
+  },
+  "H on O[CH]": {
+   "learned": {
+    "mean": 0.9717609460310961,
+    "lowest": 0.8939499380979481,
+    "pairs": 64
+   },
+   "shape": {
+    "mean": 0.9764041140809874,
+    "lowest": 0.8980065088820126,
+    "pairs": 64
+   },
+   "needed": {
+    "mean": 0.9739898944809842,
+    "lowest": 0.9006973774709028,
+    "pairs": 64
+   },
+   "atoms": 12,
+   "molecules": 10
+  },
+  "H on C[HHHO]": {
+   "learned": {
+    "mean": 0.8646813157222457,
+    "lowest": 0.5116637315333928,
+    "pairs": 45
+   },
+   "shape": {
+    "mean": 0.8818956081634409,
+    "lowest": 0.5440691591897306,
+    "pairs": 45
+   },
+   "needed": {
+    "mean": 0.8766682912415762,
+    "lowest": 0.5620084929741983,
+    "pairs": 45
+   },
+   "atoms": 12,
+   "molecules": 3
+  },
+  "H on C[CCCH]": {
+   "learned": {
+    "mean": 0.8237625758639348,
+    "lowest": 0.8237625758639348,
+    "pairs": 1
+   },
+   "shape": {
+    "mean": 0.8364231637969335,
+    "lowest": 0.8364231637969335,
+    "pairs": 1
+   },
+   "needed": {
+    "mean": 0.8517238041432641,
+    "lowest": 0.8517238041432641,
+    "pairs": 1
+   },
+   "atoms": 2,
+   "molecules": 2
+  },
+  "H on C[CCHO]": {
+   "learned": {
+    "mean": 0.9626012374743657,
+    "lowest": 0.9417097287967653,
+    "pairs": 3
+   },
+   "shape": {
+    "mean": 0.9722508736439174,
+    "lowest": 0.9582758803801031,
+    "pairs": 3
+   },
+   "needed": {
+    "mean": 0.965147186335127,
+    "lowest": 0.9474820543355001,
+    "pairs": 3
+   },
+   "atoms": 3,
+   "molecules": 3
+  },
+  "H on N[CCH]": {
+   "learned": {
+    "mean": 0.9992924923440163,
+    "lowest": 0.9990723526956293,
+    "pairs": 3
+   },
+   "shape": {
+    "mean": 0.9993641176466485,
+    "lowest": 0.9991637942543221,
+    "pairs": 3
+   },
+   "needed": {
+    "mean": 0.999568327003549,
+    "lowest": 0.9993263069067333,
+    "pairs": 3
+   },
+   "atoms": 3,
+   "molecules": 3
+  },
+  "H on C[CHHN]": {
+   "learned": {
+    "mean": 0.8588143377297492,
+    "lowest": 0.5357892698464709,
+    "pairs": 12
+   },
+   "shape": {
+    "mean": 0.9052090409694653,
+    "lowest": 0.6380328102949191,
+    "pairs": 12
+   },
+   "needed": {
+    "mean": 0.8720774089167773,
+    "lowest": 0.5944550689640621,
+    "pairs": 12
+   },
+   "atoms": 8,
+   "molecules": 2
+  },
+  "N[CHH]": {
+   "learned": {
+    "mean": 0.7569888247105602,
+    "lowest": 0.524472333807206,
+    "pairs": 9
+   },
+   "shape": {
+    "mean": 0.9887651487435236,
+    "lowest": 0.9846330432346847,
+    "pairs": 9
+   },
+   "needed": {
+    "mean": 0.7569978789237776,
+    "lowest": 0.5210111009780795,
+    "pairs": 9
+   },
+   "atoms": 5,
+   "molecules": 4
+  },
+  "N[CCH]": {
+   "learned": {
+    "mean": 0.876437575137786,
+    "lowest": 0.8139943052599435,
+    "pairs": 3
+   },
+   "shape": {
+    "mean": 0.970031460815103,
+    "lowest": 0.9525002814480351,
+    "pairs": 3
+   },
+   "needed": {
+    "mean": 0.8787610661602393,
+    "lowest": 0.8173873128863244,
+    "pairs": 3
+   },
+   "atoms": 3,
+   "molecules": 3
+  },
+  "O[C]": {
+   "learned": {
+    "mean": 0.9741185631405473,
+    "lowest": 0.8966406964326868,
+    "pairs": 135
+   },
+   "shape": {
+    "mean": 0.9836988829030326,
+    "lowest": 0.9094719076491807,
+    "pairs": 135
+   },
+   "needed": {
+    "mean": 0.9748042459509735,
+    "lowest": 0.8955366930199661,
+    "pairs": 135
+   },
+   "atoms": 17,
+   "molecules": 16
+  },
+  "O[CH]": {
+   "learned": {
+    "mean": 0.3281427570564913,
+    "lowest": -0.3599952801349791,
+    "pairs": 64
+   },
+   "shape": {
+    "mean": 0.9900338959894435,
+    "lowest": 0.958363542406354,
+    "pairs": 64
+   },
+   "needed": {
+    "mean": 0.3262530841151339,
+    "lowest": -0.3579404378948179,
+    "pairs": 64
+   },
+   "atoms": 12,
+   "molecules": 10
+  },
+  "O[CC]": {
+   "learned": {
+    "mean": 0.34186708518662545,
+    "lowest": -0.29671427835297315,
+    "pairs": 15
+   },
+   "shape": {
+    "mean": 0.9442498120869883,
+    "lowest": 0.8899293127068896,
+    "pairs": 15
+   },
+   "needed": {
+    "mean": 0.34459731585122205,
+    "lowest": -0.29662098841630474,
+    "pairs": 15
+   },
+   "atoms": 6,
+   "molecules": 6
+  }
+ },
+ "leave_one_out": {
+  "gdb_11": {
+   "table_alone": 0.1044700154279657,
+   "network": 0.004245886290685345,
+   "per_element_from_needed": 0.08885750069884701,
+   "per_kind_from_needed": 0.07592297602615479,
+   "per_element_from_learned": 0.0888010030272791,
+   "per_kind_from_learned": 0.07589649278353529,
+   "atoms": 7,
+   "atoms_without_like": 0
+  },
+  "gdb_12": {
+   "table_alone": 0.1287406333494468,
+   "network": 0.005380061605879071,
+   "per_element_from_needed": 0.1091656846263827,
+   "per_kind_from_needed": 0.02946148823561578,
+   "per_element_from_learned": 0.10899760193507572,
+   "per_kind_from_learned": 0.029427319392905497,
+   "atoms": 6,
+   "atoms_without_like": 0
+  },
+  "gdb_13": {
+   "table_alone": 0.12918390637166544,
+   "network": 0.0024574378806315245,
+   "per_element_from_needed": 0.1165001624634748,
+   "per_kind_from_needed": 0.04214216112332491,
+   "per_element_from_learned": 0.11658476721969505,
+   "per_kind_from_learned": 0.04211469521126034,
+   "atoms": 11,
+   "atoms_without_like": 0
+  },
+  "gdb_14": {
+   "table_alone": 0.13053380813692947,
+   "network": 0.00293154248020443,
+   "per_element_from_needed": 0.11540678000213928,
+   "per_kind_from_needed": 0.06215378568219026,
+   "per_element_from_learned": 0.11540061139903844,
+   "per_kind_from_learned": 0.062076068595185954,
+   "atoms": 9,
+   "atoms_without_like": 0
+  },
+  "gdb_15": {
+   "table_alone": 0.1312755586064617,
+   "network": 0.003347680318337357,
+   "per_element_from_needed": 0.13131985564468845,
+   "per_kind_from_needed": 0.0684267743069522,
+   "per_element_from_learned": 0.13144488981338243,
+   "per_kind_from_learned": 0.06856097795809592,
+   "atoms": 9,
+   "atoms_without_like": 0
+  },
+  "gdb_16": {
+   "table_alone": 0.17169154591004304,
+   "network": 0.0027230176658907283,
+   "per_element_from_needed": 0.18651670232347733,
+   "per_kind_from_needed": 0.19837186201476034,
+   "per_element_from_learned": 0.18664087333634638,
+   "per_kind_from_learned": 0.19854191641938984,
+   "atoms": 9,
+   "atoms_without_like": 0
+  },
+  "gdb_17": {
+   "table_alone": 0.15513957235530063,
+   "network": 0.003424186957117647,
+   "per_element_from_needed": 0.16456389701942287,
+   "per_kind_from_needed": 0.1745801703353524,
+   "per_element_from_learned": 0.16464989387605974,
+   "per_kind_from_learned": 0.17479434284182135,
+   "atoms": 7,
+   "atoms_without_like": 0
+  },
+  "gdb_18": {
+   "table_alone": 0.11289123997612012,
+   "network": 0.0024781654809605453,
+   "per_element_from_needed": 0.09964491473090403,
+   "per_kind_from_needed": 0.10000230360828485,
+   "per_element_from_learned": 0.0995887530125269,
+   "per_kind_from_learned": 0.09997615916229102,
+   "atoms": 10,
+   "atoms_without_like": 0
+  },
+  "gdb_19": {
+   "table_alone": 0.13453705935682622,
+   "network": 0.0026725453995971363,
+   "per_element_from_needed": 0.11734812121868746,
+   "per_kind_from_needed": 0.08877040921484872,
+   "per_element_from_learned": 0.1172085615963758,
+   "per_kind_from_learned": 0.08876464393714467,
+   "atoms": 9,
+   "atoms_without_like": 0
+  },
+  "gdb_20": {
+   "table_alone": 0.14800106544942426,
+   "network": 0.0031793335063144,
+   "per_element_from_needed": 0.1331239183231365,
+   "per_kind_from_needed": 0.11334176425502616,
+   "per_element_from_learned": 0.13297479083854372,
+   "per_kind_from_learned": 0.11330468924942236,
+   "atoms": 8,
+   "atoms_without_like": 1
+  },
+  "gdb_21": {
+   "table_alone": 0.1422681428623573,
+   "network": 0.002155872373426529,
+   "per_element_from_needed": 0.13161726642211982,
+   "per_kind_from_needed": 0.03600858582346467,
+   "per_element_from_learned": 0.1317020957422185,
+   "per_kind_from_learned": 0.036069876739384596,
+   "atoms": 14,
+   "atoms_without_like": 0
+  },
+  "gdb_22": {
+   "table_alone": 0.1416110154983603,
+   "network": 0.0024131498452524447,
+   "per_element_from_needed": 0.1284850224474514,
+   "per_kind_from_needed": 0.07866427932170321,
+   "per_element_from_learned": 0.12849649268107968,
+   "per_kind_from_learned": 0.07861640256002791,
+   "atoms": 12,
+   "atoms_without_like": 0
+  },
+  "gdb_28": {
+   "table_alone": 0.09948337799569114,
+   "network": 0.003232241648105693,
+   "per_element_from_needed": 0.08344870570977925,
+   "per_kind_from_needed": 0.022950190395361204,
+   "per_element_from_learned": 0.08339721844885009,
+   "per_kind_from_learned": 0.02307366952932311,
+   "atoms": 6,
+   "atoms_without_like": 0
+  },
+  "gdb_35": {
+   "table_alone": 0.11638128289518102,
+   "network": 0.002332512002490845,
+   "per_element_from_needed": 0.10067182963965463,
+   "per_kind_from_needed": 0.03448262119580293,
+   "per_element_from_learned": 0.10065422415912177,
+   "per_kind_from_learned": 0.03444867554761261,
+   "atoms": 10,
+   "atoms_without_like": 0
+  },
+  "gdb_36": {
+   "table_alone": 0.11633417303851266,
+   "network": 0.002656301720170896,
+   "per_element_from_needed": 0.10066083715439487,
+   "per_kind_from_needed": 0.04525759813703576,
+   "per_element_from_learned": 0.10055106260139893,
+   "per_kind_from_learned": 0.04528982742838257,
+   "atoms": 9,
+   "atoms_without_like": 4
+  },
+  "gdb_37": {
+   "table_alone": 0.1210587221692079,
+   "network": 0.003443909172490038,
+   "per_element_from_needed": 0.11781106262619838,
+   "per_kind_from_needed": 0.11729538004675476,
+   "per_element_from_learned": 0.11780538310657317,
+   "per_kind_from_learned": 0.11714802786162126,
+   "atoms": 8,
+   "atoms_without_like": 2
+  },
+  "gdb_38": {
+   "table_alone": 0.11055378594014886,
+   "network": 0.002908526868458834,
+   "per_element_from_needed": 0.09907641270104853,
+   "per_kind_from_needed": 0.07148877981479003,
+   "per_element_from_learned": 0.09902443389645312,
+   "per_kind_from_learned": 0.07138654976594334,
+   "atoms": 8,
+   "atoms_without_like": 0
+  },
+  "gdb_39": {
+   "table_alone": 0.1185815192656797,
+   "network": 0.0015691348319809644,
+   "per_element_from_needed": 0.10820206938991317,
+   "per_kind_from_needed": 0.045463381422496826,
+   "per_element_from_learned": 0.10824885898915201,
+   "per_kind_from_learned": 0.045393246587758215,
+   "atoms": 14,
+   "atoms_without_like": 0
+  },
+  "gdb_40": {
+   "table_alone": 0.12129571808544662,
+   "network": 0.0017451178688291079,
+   "per_element_from_needed": 0.10870101171372056,
+   "per_kind_from_needed": 0.060005499269871365,
+   "per_element_from_learned": 0.10867560281403073,
+   "per_kind_from_learned": 0.05987275349255406,
+   "atoms": 12,
+   "atoms_without_like": 0
+  },
+  "gdb_41": {
+   "table_alone": 0.12523690838787477,
+   "network": 0.001838889148159369,
+   "per_element_from_needed": 0.12229293972643003,
+   "per_kind_from_needed": 0.055826047757744336,
+   "per_element_from_learned": 0.12238022603187278,
+   "per_kind_from_learned": 0.055929786051479795,
+   "atoms": 12,
+   "atoms_without_like": 0
+  },
+  "gdb_42": {
+   "table_alone": 0.11226451832007325,
+   "network": 0.002457965290763428,
+   "per_element_from_needed": 0.10908464205453094,
+   "per_kind_from_needed": 0.10674710525713353,
+   "per_element_from_learned": 0.1090503990873093,
+   "per_kind_from_learned": 0.10659551352018914,
+   "atoms": 10,
+   "atoms_without_like": 0
+  },
+  "gdb_69": {
+   "table_alone": 0.12717693194300086,
+   "network": 0.002397669363477965,
+   "per_element_from_needed": 0.11324971105898442,
+   "per_kind_from_needed": 0.07721595586441043,
+   "per_element_from_learned": 0.11321609687399317,
+   "per_kind_from_learned": 0.07718072134409214,
+   "atoms": 11,
+   "atoms_without_like": 0
+  },
+  "gdb_128": {
+   "table_alone": 0.11061953046456817,
+   "network": 0.001667889491083367,
+   "per_element_from_needed": 0.09718680234726898,
+   "per_kind_from_needed": 0.03766216709956325,
+   "per_element_from_learned": 0.09715070678660646,
+   "per_kind_from_learned": 0.03758968983539947,
+   "atoms": 13,
+   "atoms_without_like": 0
+  },
+  "gdb_129": {
+   "table_alone": 0.12333325920944574,
+   "network": 0.001886044334974879,
+   "per_element_from_needed": 0.10731187065335743,
+   "per_kind_from_needed": 0.06747910819813017,
+   "per_element_from_learned": 0.10722750304880378,
+   "per_kind_from_learned": 0.06744590841480173,
+   "atoms": 12,
+   "atoms_without_like": 0
+  },
+  "gdb_138": {
+   "table_alone": 0.11748398118765613,
+   "network": 0.0018392673442964042,
+   "per_element_from_needed": 0.1085612995392568,
+   "per_kind_from_needed": 0.07284033251262312,
+   "per_element_from_learned": 0.1084849226703282,
+   "per_kind_from_learned": 0.07271180198741178,
+   "atoms": 13,
+   "atoms_without_like": 0
+  },
+  "gdb_151": {
+   "table_alone": 0.16554267920287968,
+   "network": 0.0022654957245761853,
+   "per_element_from_needed": 0.1684106366734997,
+   "per_kind_from_needed": 0.16668321449828905,
+   "per_element_from_learned": 0.16838410783906055,
+   "per_kind_from_learned": 0.16669641966759147,
+   "atoms": 14,
+   "atoms_without_like": 1
+  },
+  "gdb_155": {
+   "table_alone": 0.14230259912697427,
+   "network": 0.0018776956394623032,
+   "per_element_from_needed": 0.1499177117739218,
+   "per_kind_from_needed": 0.15581824146755122,
+   "per_element_from_learned": 0.1499705273959348,
+   "per_kind_from_learned": 0.1559490027539779,
+   "atoms": 11,
+   "atoms_without_like": 0
+  },
+  "gdb_156": {
+   "table_alone": 0.10107785177153604,
+   "network": 0.0017568568997560947,
+   "per_element_from_needed": 0.10213496364992411,
+   "per_kind_from_needed": 0.08333903886252941,
+   "per_element_from_learned": 0.10205662852767913,
+   "per_kind_from_learned": 0.08329115383108836,
+   "atoms": 13,
+   "atoms_without_like": 4
+  },
+  "gdb_177": {
+   "table_alone": 0.095827128834106,
+   "network": 0.00680683365064915,
+   "per_element_from_needed": 0.12433364843139055,
+   "per_kind_from_needed": 0.12433364843139055,
+   "per_element_from_learned": 0.12444175821164542,
+   "per_kind_from_learned": 0.12444175821164542,
+   "atoms": 5,
+   "atoms_without_like": 5
+  },
+  "gdb_210": {
+   "table_alone": 0.1354688078474326,
+   "network": 0.0016108956000632202,
+   "per_element_from_needed": 0.1380074932893783,
+   "per_kind_from_needed": 0.12266747195548605,
+   "per_element_from_learned": 0.13801479121768248,
+   "per_kind_from_learned": 0.12286519752146105,
+   "atoms": 10,
+   "atoms_without_like": 5
+  },
+  "gdb_249": {
+   "table_alone": 0.1474717661074176,
+   "network": 0.0025329813857629512,
+   "per_element_from_needed": 0.14157907481984872,
+   "per_kind_from_needed": 0.11990914879993796,
+   "per_element_from_learned": 0.14150773510002304,
+   "per_kind_from_learned": 0.11988507076666899,
+   "atoms": 10,
+   "atoms_without_like": 3
+  },
+  "gdb_255": {
+   "table_alone": 0.12132267711485868,
+   "network": 0.0017166362476208426,
+   "per_element_from_needed": 0.1085770376214631,
+   "per_kind_from_needed": 0.03376808299940647,
+   "per_element_from_learned": 0.1085746053210285,
+   "per_kind_from_learned": 0.03374799040948948,
+   "atoms": 16,
+   "atoms_without_like": 0
+  },
+  "gdb_260": {
+   "table_alone": 0.11718663379328079,
+   "network": 0.0015395106997945138,
+   "per_element_from_needed": 0.10445294810585105,
+   "per_kind_from_needed": 0.07552526617542088,
+   "per_element_from_learned": 0.10437729535189275,
+   "per_kind_from_learned": 0.07544926191775549,
+   "atoms": 14,
+   "atoms_without_like": 0
+  }
+ },
+ "mean": {
+  "table_alone": 0.1265559823030871,
+  "per_element_from_needed": 0.11927947074547111,
+  "per_kind_from_needed": 0.08377590424573961,
+  "per_kind_from_learned": 0.08377380640293067,
+  "network": 0.0026512501435534607
+ },
+ "mean_where_every_atom_has_a_like_atom": {
+  "table_alone": 0.12582260886325428,
+  "per_element_from_needed": 0.11640643598531103,
+  "per_kind_from_needed": 0.07487110300491832,
+  "per_kind_from_learned": 0.07486453867035323,
+  "network": 0.002529545883099251
+ },
+ "molecules_where_every_atom_has_a_like_atom": 25
+}

@@ -1,0 +1,51 @@
+{
+ "molecule": "gdb_14",
+ "hydrogens": {
+  "H3": {
+   "different_state": true,
+   "distance": 0.00811509779251615,
+   "energy_above_mHa": 0.012861343009262782,
+   "projected_gradient": 1.1407724713034552e-06
+  },
+  "H4": {
+   "different_state": true,
+   "distance": 0.008353960409208085,
+   "energy_above_mHa": 0.019901380994724605,
+   "projected_gradient": 3.178001208224696e-06
+  },
+  "H5": {
+   "different_state": true,
+   "distance": 0.008313107966472276,
+   "energy_above_mHa": 0.013476025685577042,
+   "projected_gradient": 3.334316313958058e-08
+  },
+  "H6": {
+   "different_state": false,
+   "distance": 6.202006309737892e-11,
+   "energy_above_mHa": -5.6843418860808015e-11,
+   "projected_gradient": 3.0028418156893537e-10
+  },
+  "H7": {
+   "different_state": false,
+   "distance": 6.326543943031214e-11,
+   "energy_above_mHa": 5.6843418860808015e-11,
+   "projected_gradient": 2.6106522508224557e-10
+  },
+  "H8": {
+   "different_state": false,
+   "distance": 1.4498673812931232e-10,
+   "energy_above_mHa": 5.6843418860808015e-11,
+   "projected_gradient": 2.2129360529516865e-10
+  }
+ },
+ "certified": {
+  "found_by_pushing_on": "H3",
+  "projected_gradient": 1.9197215693717677e-12,
+  "lowest_curvature_Ha": 0.22971012572710078,
+  "energy_above_mHa": 0.012861343009262782,
+  "density_difference_to_ground_state": 0.0022791627305844063,
+  "density_error_of_ground_state": 0.002746916166823075,
+  "package_optimiser_ends_at_distance_from_it": 5.58804942392869e-08,
+  "package_optimiser_ends_at_distance_from_ground_state": 0.008115098038958908
+ }
+}

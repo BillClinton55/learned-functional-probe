@@ -1,0 +1,40 @@
+{
+ "title": "V2 first derivative [gdb_14]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "coordinate maps",
+   "passed": true,
+   "detail": "J p from raw coordinates against the network side: relative difference 3.5e-14"
+  },
+  {
+   "check": "network gradient against finite differences of its energy",
+   "passed": true,
+   "detail": "relative difference 7.9e-07"
+  },
+  {
+   "check": "Euler residual of the network at the Kohn-Sham density",
+   "passed": true,
+   "detail": "0.293% of |P(J p + v)|"
+  },
+  {
+   "check": "control: Thomas-Fermi + PBE xc in the network's place fails the same test",
+   "passed": true,
+   "detail": "38.5%"
+  },
+  {
+   "check": "sensitivity: the residual grows when the density leaves the ground state",
+   "passed": true,
+   "detail": "|dp| = 0.003: 1.03%; |dp| = 0.01: 4.10%; |dp| = 0.03: 27.43%"
+  }
+ ],
+ "numbers": {
+  "residual_fraction": 0.002931542498722978,
+  "control_residual_fraction": 0.3850862977493005,
+  "displaced": {
+   "0.003": 0.010258782834080047,
+   "0.01": 0.04102252323688499,
+   "0.03": 0.27432261375942985
+  }
+ }
+}

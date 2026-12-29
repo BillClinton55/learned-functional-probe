@@ -1,0 +1,196 @@
+{
+ "title": "V8 field response [gdb_14]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "dipole integrals of the density basis: analytic against grid",
+   "passed": true,
+   "detail": "largest relative difference 6.3e-05"
+  },
+  {
+   "check": "the fitted densities give the Kohn-Sham polarisability",
+   "passed": true,
+   "detail": "largest difference 0.16%"
+  },
+  {
+   "check": "Kohn-Sham response is linear at this field",
+   "passed": true,
+   "detail": "xx at f = 0.001: 25.9936, at f/2: 25.9934"
+  },
+  {
+   "check": "the network's Hessian plus J is positive on electron-conserving changes",
+   "passed": true,
+   "detail": "lowest eigenvalue 0.215 Ha"
+  },
+  {
+   "check": "every minimum in a field is converged",
+   "passed": true,
+   "detail": "largest projected gradient 8.5e-10"
+  },
+  {
+   "check": "linear response and direct minimisation agree",
+   "passed": true,
+   "detail": "ratio per axis [1.005 1.    1.005]"
+  },
+  {
+   "check": "the network's response is linear at this field",
+   "passed": true,
+   "detail": "xx at f: 79.564, at f/2: 79.593"
+  },
+  {
+   "check": "CLAIM: the network's polarisability is more than twice the Kohn-Sham one on every axis",
+   "passed": true,
+   "detail": "network / Kohn-Sham: xx 3.06, yy 3.81, zz 3.06; mean polarisability 94.69 against 28.35 a.u."
+  },
+  {
+   "check": "control: the response to a bump on a bond is right",
+   "passed": true,
+   "detail": "network / Kohn-Sham 1.074 on the bond; not scored, on a hydrogen: 1.32 for a repulsive bump of 0.01 Ha, 4.93 for an attractive one"
+  },
+  {
+   "check": "with only the 50 softest exact modes free the network agrees with the exact Hessian",
+   "passed": true,
+   "detail": "network / exact per axis: [1.178 1.112 1.144]"
+  },
+  {
+   "check": "the exact response matrix with all modes free gives the Kohn-Sham polarisability",
+   "passed": true,
+   "detail": "response matrix / Kohn-Sham runs: [0.998 0.994 0.996]"
+  },
+  {
+   "check": "the package's own optimiser gives the same excess",
+   "passed": true,
+   "detail": "network / Kohn-Sham along x: 3.06 (direct minimisation here: 3.06)"
+  }
+ ],
+ "numbers": {
+  "alpha_kohn_sham": [
+   25.993631943978418,
+   31.55690633139839,
+   27.510978171684794
+  ],
+  "alpha_network_minimised": [
+   79.56429980045847,
+   120.3374636178192,
+   84.15776856814244
+  ],
+  "alpha_network_linear_response": [
+   79.99317685375185,
+   120.33825897527409,
+   84.6181620368368
+  ],
+  "alpha_exact_response_matrix": [
+   25.95165833725975,
+   31.354258993136586,
+   27.413217328106036
+  ],
+  "alpha_package_optimiser_xx": 79.55470771015793,
+  "ratio_network_to_kohn_sham": [
+   3.060915072273693,
+   3.8133479357603,
+   3.059061297019253
+  ],
+  "by_modes_free": [
+   {
+    "k": 10,
+    "exact_stiffness_of_mode_k_Ha": 3.31840352542163,
+    "network": [
+     0.6477191360612762,
+     2.700915466791034,
+     1.7987839804148957
+    ],
+    "exact": [
+     0.6103073477567029,
+     2.481853782440754,
+     1.693411151119185
+    ]
+   },
+   {
+    "k": 25,
+    "exact_stiffness_of_mode_k_Ha": 6.737648391953918,
+    "network": [
+     10.581254772804332,
+     10.982243121687112,
+     10.507332665449164
+    ],
+    "exact": [
+     8.183853955385388,
+     9.627297386794334,
+     8.474066623161061
+    ]
+   },
+   {
+    "k": 50,
+    "exact_stiffness_of_mode_k_Ha": 12.181316338023628,
+    "network": [
+     13.20637168433296,
+     13.220865407664132,
+     14.095028932812749
+    ],
+    "exact": [
+     11.21005439187844,
+     11.892927692983656,
+     12.320459277483
+    ]
+   },
+   {
+    "k": 100,
+    "exact_stiffness_of_mode_k_Ha": 29.965043767669087,
+    "network": [
+     16.84755408984011,
+     17.298470275044743,
+     17.407773456299616
+    ],
+    "exact": [
+     14.774202699864933,
+     15.875101687707826,
+     15.521759219316703
+    ]
+   },
+   {
+    "k": 200,
+    "exact_stiffness_of_mode_k_Ha": 348.9053167905315,
+    "network": [
+     34.77273745677418,
+     47.75450134886083,
+     36.12070940788115
+    ],
+    "exact": [
+     25.712867478184464,
+     30.59236295641127,
+     27.02782715052779
+    ]
+   },
+   {
+    "k": 300,
+    "exact_stiffness_of_mode_k_Ha": 13197.585057516912,
+    "network": [
+     53.653367589148495,
+     71.24927585206197,
+     55.333119786025655
+    ],
+    "exact": [
+     25.94913779708282,
+     31.374563282829477,
+     27.413080114207922
+    ]
+   }
+  ],
+  "bumps": [
+   {
+    "bump": "bond C1-O2",
+    "ratio": 1.0738297369710856,
+    "ratio_repulsive": 1.0736296015664062,
+    "ratio_attractive": 1.0740298521003018,
+    "gradient": 7.285573466637535e-10
+   },
+   {
+    "bump": "atom H3",
+    "ratio": 3.1271219586419057,
+    "ratio_repulsive": 1.3193472219616955,
+    "ratio_attractive": 4.932516148864251,
+    "gradient": 1.9021394255875846e-06
+   }
+  ]
+ }
+}

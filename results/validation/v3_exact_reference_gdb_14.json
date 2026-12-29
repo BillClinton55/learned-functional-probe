@@ -1,0 +1,38 @@
+{
+ "title": "V3 exact reference [gdb_14]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "analytic xc Hessian against finite differences",
+   "passed": true,
+   "detail": "relative difference 1.6e-06"
+  },
+  {
+   "check": "R predicts real Kohn-Sham density changes",
+   "passed": true,
+   "detail": "relative errors 0.15%, 0.17%, 0.25%"
+  },
+  {
+   "check": "constant potential causes no response",
+   "passed": true,
+   "detail": "|R w| is 1.2e-03 of (largest softness x |w|)"
+  },
+  {
+   "check": "the reference is symmetric where it matters",
+   "passed": true,
+   "detail": "antisymmetric part: 0.061% on the 100 softest modes, 1.44% overall"
+  },
+  {
+   "check": "sign: -R is positive on electron-conserving changes",
+   "passed": true,
+   "detail": "softness from 0.652 down to -3.54e-04; modes holding 90% / 99% of the response: 42 / 104 of 453"
+  }
+ ],
+ "numbers": {
+  "prediction_errors": [
+   0.0014503819223486037,
+   0.0017189596110100732,
+   0.00254732293256078
+  ]
+ }
+}

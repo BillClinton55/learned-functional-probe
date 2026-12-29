@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      # The tests need neither the checkpoint nor PySCF: they cover the scores, the library test, the molecule checks,
+      # and that every number quoted in the README follows from results/.
+      - run: pip install numpy
+      - run: python -m unittest -v

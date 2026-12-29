@@ -1,0 +1,169 @@
+=== V1 energy [gdb_14] ===
+[PASS] density optimisation converged: converged = True
+[PASS] energy at the network's own ground state: error +1.473 mHa
+[PASS] energy at the fitted Kohn-Sham density: error +1.536 mHa
+[PASS] electrons in the fitted density: 25.99904 against 26
+--- 4 of 4 checks passed
+=== V2 first derivative [gdb_14] ===
+[PASS] coordinate maps: J p from raw coordinates against the network side: relative difference 3.5e-14
+[PASS] network gradient against finite differences of its energy: relative difference 7.9e-07
+[PASS] Euler residual of the network at the Kohn-Sham density: 0.293% of |P(J p + v)|
+[PASS] control: Thomas-Fermi + PBE xc in the network's place fails the same test: 38.5%
+[PASS] sensitivity: the residual grows when the density leaves the ground state: |dp| = 0.003: 1.03%; |dp| = 0.01: 4.10%; |dp| = 0.03: 27.43%
+--- 5 of 5 checks passed
+=== V3 exact reference [gdb_14] ===
+[PASS] analytic xc Hessian against finite differences: relative difference 1.6e-06
+[PASS] R predicts real Kohn-Sham density changes: relative errors 0.15%, 0.17%, 0.25%
+[PASS] constant potential causes no response: |R w| is 1.2e-03 of (largest softness x |w|)
+[PASS] the reference is symmetric where it matters: antisymmetric part: 0.061% on the 100 softest modes, 1.44% overall
+[PASS] sign: -R is positive on electron-conserving changes: softness from 0.652 down to -3.54e-04; modes holding 90% / 99% of the response: 42 / 104 of 453
+--- 5 of 5 checks passed
+=== V4 second derivative [gdb_11] ===
+[PASS] network explains more than 90% of the exact kinetic Hessian on the 50 softest modes, in both pictures: relative error 8% and 6% (90% explained is a 32% error); featureless matrix 42% and 57%; softest direction 0.85 of the exact stiffness
+[PASS] control: Thomas-Fermi does not: relative error 47% and 98%
+[PASS] direct test: curvature along real density changes: network + Hartree / exact: 0.990, 0.996, 0.943; network's own part: 0.970, 0.982, 0.906
+--- 3 of 3 checks passed
+=== V4 second derivative [gdb_13] ===
+[PASS] network explains more than 90% of the exact kinetic Hessian on the 50 softest modes, in both pictures: relative error 15% and 20% (90% explained is a 32% error); featureless matrix 34% and 37%; softest direction 0.91 of the exact stiffness
+[PASS] control: Thomas-Fermi does not: relative error 36% and 108%
+[FAIL] direct test: curvature along real density changes: network + Hartree / exact: 1.108, 1.119, 0.964; network's own part: 1.339, 1.370, 0.941
+--- 2 of 3 checks passed
+=== V4 second derivative [gdb_14] ===
+[PASS] network explains more than 90% of the exact kinetic Hessian on the 50 softest modes, in both pictures: relative error 10% and 23% (90% explained is a 32% error); featureless matrix 39% and 50%; softest direction 0.53 of the exact stiffness
+[PASS] control: Thomas-Fermi does not: relative error 41% and 96%
+[PASS] direct test: curvature along real density changes: network + Hartree / exact: 0.908, 0.923, 0.953; network's own part: 0.714, 0.702, 0.922
+--- 3 of 3 checks passed
+=== V4 second derivative [gdb_15] ===
+[FAIL] network explains more than 90% of the exact kinetic Hessian on the 50 softest modes, in both pictures: relative error 18% and 64% (90% explained is a 32% error); featureless matrix 39% and 50%; softest direction 0.27 of the exact stiffness
+[PASS] control: Thomas-Fermi does not: relative error 41% and 95%
+[PASS] direct test: curvature along real density changes: network + Hartree / exact: 0.900, 0.904, 0.921; network's own part: 0.692, 0.706, 0.863
+--- 2 of 3 checks passed
+=== V5 third derivative [gdb_11] ===
+[PASS] exact mixed value: three orderings agree: mean -5.2926e-08, spread 0.175%
+[PASS] exact mixed value: fitted and unfitted agree: difference 0.01%
+[PASS] one probe, second order: total energies against density route: from energies -5.646072e-04, from densities -5.646009e-04, fitted -5.646433e-04
+[PASS] one probe, third order: total energies against density route: from energies 3.9079e-06, from densities 3.9081e-06, fitted 3.9064e-06
+[PASS] network's second-order energy along a real response: network / exact = 0.990
+[PASS] network's mixed value is stable with step size: 9.3532e-07 (h = 0.05), 9.3298e-07 (h = 0.01)
+[PASS] network's mixed value: Hessian route and energies-only route agree: from energies 1.0051e-06 (h = 0.2), 9.5169e-07 (h = 0.1)
+[PASS] CLAIM: along one real response the network's third derivative is not the exact one: network -6.9023e-06 (-6.9110e-06 at h = 0.05), exact 3.9064e-06, network / exact = -1.8
+--- 8 of 8 checks passed
+=== V5 third derivative [gdb_12] ===
+[PASS] exact mixed value: three orderings agree: mean -1.7563e-07, spread 0.107%
+[PASS] exact mixed value: fitted and unfitted agree: difference 0.01%
+[PASS] one probe, second order: total energies against density route: from energies -7.378999e-04, from densities -7.378884e-04, fitted -7.379185e-04
+[PASS] one probe, third order: total energies against density route: from energies 2.2926e-06, from densities 2.2926e-06, fitted 2.2906e-06
+[PASS] network's second-order energy along a real response: network / exact = 1.039
+[PASS] network's mixed value is stable with step size: 3.5268e-06 (h = 0.05), 3.5294e-06 (h = 0.01)
+[PASS] network's mixed value: Hessian route and energies-only route agree: from energies 3.4325e-06 (h = 0.2), 3.5051e-06 (h = 0.1)
+[PASS] CLAIM: along one real response the network's third derivative is not the exact one: network -5.0026e-05 (-4.9978e-05 at h = 0.05), exact 2.2906e-06, network / exact = -21.8
+--- 8 of 8 checks passed
+=== V5 third derivative [gdb_13] ===
+[PASS] exact mixed value: three orderings agree: mean -2.9609e-08, spread 0.016%
+[PASS] exact mixed value: fitted and unfitted agree: difference 0.04%
+[PASS] one probe, second order: total energies against density route: from energies -5.646065e-04, from densities -5.646001e-04, fitted -5.646443e-04
+[PASS] one probe, third order: total energies against density route: from energies 3.9744e-06, from densities 3.9745e-06, fitted 3.9729e-06
+[PASS] network's second-order energy along a real response: network / exact = 1.108
+[PASS] network's mixed value is stable with step size: 2.8993e-06 (h = 0.05), 2.8913e-06 (h = 0.01)
+[PASS] network's mixed value: Hessian route and energies-only route agree: from energies 3.3311e-06 (h = 0.2), 3.0053e-06 (h = 0.1)
+[PASS] CLAIM: along one real response the network's third derivative is not the exact one: network -9.5969e-05 (-9.5892e-05 at h = 0.05), exact 3.9729e-06, network / exact = -24.2
+--- 8 of 8 checks passed
+=== V5 third derivative [gdb_14] ===
+[PASS] exact mixed value: three orderings agree: mean -2.1757e-08, spread 0.029%
+[PASS] exact mixed value: fitted and unfitted agree: difference 0.03%
+[PASS] one probe, second order: total energies against density route: from energies -5.638813e-04, from densities -5.638749e-04, fitted -5.639229e-04
+[PASS] one probe, third order: total energies against density route: from energies 3.9323e-06, from densities 3.9325e-06, fitted 3.9308e-06
+[PASS] network's second-order energy along a real response: network / exact = 0.908
+[PASS] network's mixed value is stable with step size: 8.2670e-06 (h = 0.05), 8.2661e-06 (h = 0.01)
+[PASS] network's mixed value: Hessian route and energies-only route agree: from energies 8.3566e-06 (h = 0.2), 8.2924e-06 (h = 0.1)
+[PASS] CLAIM: along one real response the network's third derivative is not the exact one: network -3.4208e-05 (-3.4123e-05 at h = 0.05), exact 3.9308e-06, network / exact = -8.7
+--- 8 of 8 checks passed
+=== V5 third derivative [gdb_15] ===
+[PASS] exact mixed value: three orderings agree: mean -4.8028e-08, spread 0.004%
+[PASS] exact mixed value: fitted and unfitted agree: difference 0.01%
+[PASS] one probe, second order: total energies against density route: from energies -5.588015e-04, from densities -5.587951e-04, fitted -5.588425e-04
+[PASS] one probe, third order: total energies against density route: from energies 3.9880e-06, from densities 3.9882e-06, fitted 3.9862e-06
+[PASS] network's second-order energy along a real response: network / exact = 0.900
+[PASS] network's mixed value is stable with step size: 2.3098e-06 (h = 0.05), 2.3103e-06 (h = 0.01)
+[PASS] network's mixed value: Hessian route and energies-only route agree: from energies 2.2708e-06 (h = 0.2), 2.3006e-06 (h = 0.1)
+[PASS] CLAIM: along one real response the network's third derivative is not the exact one: network 9.6954e-06 (9.6885e-06 at h = 0.05), exact 3.9862e-06, network / exact = +2.4
+--- 8 of 8 checks passed
+=== V5 third derivative [gdb_16] ===
+[PASS] exact mixed value: three orderings agree: mean -4.7144e-08, spread 0.026%
+[PASS] exact mixed value: fitted and unfitted agree: difference 0.00%
+[PASS] one probe, second order: total energies against density route: from energies -5.676466e-04, from densities -5.676398e-04, fitted -5.676625e-04
+[PASS] one probe, third order: total energies against density route: from energies 4.0281e-06, from densities 4.0282e-06, fitted 4.0271e-06
+[PASS] network's second-order energy along a real response: network / exact = 0.982
+[PASS] network's mixed value is stable with step size: -2.9359e-06 (h = 0.05), -2.9358e-06 (h = 0.01)
+[PASS] network's mixed value: Hessian route and energies-only route agree: from energies -2.9387e-06 (h = 0.2), -2.9369e-06 (h = 0.1)
+[PASS] CLAIM: along one real response the network's third derivative is not the exact one: network 3.2210e-05 (3.2166e-05 at h = 0.05), exact 4.0271e-06, network / exact = +8.0
+--- 8 of 8 checks passed
+=== V5 third derivative [gdb_17] ===
+[PASS] exact mixed value: three orderings agree: mean -8.2309e-08, spread 0.020%
+[PASS] exact mixed value: fitted and unfitted agree: difference 0.00%
+[PASS] one probe, second order: total energies against density route: from energies -5.601497e-04, from densities -5.601431e-04, fitted -5.601591e-04
+[PASS] one probe, third order: total energies against density route: from energies 3.9945e-06, from densities 3.9946e-06, fitted 3.9933e-06
+[PASS] network's second-order energy along a real response: network / exact = 0.947
+[PASS] network's mixed value is stable with step size: 1.4820e-06 (h = 0.05), 1.4857e-06 (h = 0.01)
+[PASS] network's mixed value: Hessian route and energies-only route agree: from energies 1.3572e-06 (h = 0.2), 1.4537e-06 (h = 0.1)
+[PASS] CLAIM: along one real response the network's third derivative is not the exact one: network 1.4939e-05 (1.4941e-05 at h = 0.05), exact 3.9933e-06, network / exact = +3.7
+--- 8 of 8 checks passed
+=== V6 smoothness and automatic differentiation [gdb_14] ===
+[PASS] no ReLU-type activation in the loaded network: activations found: {'SiLU': 3, 'GELU': 11}; layer norms: 8
+[PASS] no kinks along the real density response: ratio of second differences over 157 points of the window -0.02 to +0.02: lowest 3.713, median 3.996, highest 4.246 (smooth: 4); the curvature itself runs from 0.62 to 2.58, 1.63 at the ground state
+[PASS] first derivative along the real density response: energies against automatic: -5.54781598e+00 against -5.54781598e+00 (|gradient| = 21.07)
+[PASS] second derivative along the real density response: energies against automatic: 1.62580189 against 1.62580124
+[PASS] third derivative along the real density response: three numerical routes agree: from energies -48.06839, from gradients -48.07171, from Hessians -48.03303
+[PASS] no kinks along the random direction: ratio of second differences over 157 points of the window -0.02 to +0.02: lowest 3.792, median 4.000, highest 4.083 (smooth: 4); the curvature itself runs from 30.50 to 113.24, 30.50 at the ground state
+[PASS] first derivative along the random direction: energies against automatic: 4.41702265e-01 against 4.41702265e-01 (|gradient| = 21.07)
+[PASS] second derivative along the random direction: energies against automatic: 30.49869213 against 30.49869193
+[PASS] third derivative along the random direction: three numerical routes agree: from energies 23.36105, from gradients 23.35717, from Hessians 23.37121
+[PASS] minimal test: PyTorch's built-in layer norm is wrong at third order: built-in: nested 0.027425 against numerical 0.028944; basic operations: nested 0.028944 against numerical 0.028944 (torch 2.4.1+cpu)
+--- 10 of 10 checks passed
+=== V7 density only [gdb_14] ===
+[PASS] Part A: the same molecule rebuilt, rotated or reordered gives the same network energy: rebuilt: network +0.0000 mHa (Kohn-Sham itself -0.0000); rotated and shifted 1: network -0.0137 mHa (Kohn-Sham itself -0.0017); rotated and shifted 2: network +0.0142 mHa (Kohn-Sham itself +0.0008); atoms in reverse order: network +0.0000 mHa (Kohn-Sham itself -0.0000)
+[PASS] Part B: the two inputs describe the same density: largest density difference on the grid 0.0e+00, largest Hartree change 0.0e+00 mHa
+[PASS] Part B, CLAIM: the network's energy changes although the density is identical: 0.05 bohr: H3 on C0: -8.80 mHa (fitted without it), -9.30 mHa (coefficients deleted); H6 on C1: -4.29 mHa (fitted without it), -4.14 mHa (coefficients deleted); H8 on O2: +0.04 mHa (fitted without it), -0.97 mHa (coefficients deleted)
+--- 3 of 3 checks passed
+=== V8 field response [gdb_12] ===
+[PASS] dipole integrals of the density basis: analytic against grid: largest relative difference 2.7e-05
+[PASS] the fitted densities give the Kohn-Sham polarisability: largest difference 0.56%
+[PASS] Kohn-Sham response is linear at this field: xx at f = 0.001: 24.9219, at f/2: 24.9203
+[PASS] the network's Hessian plus J is positive on electron-conserving changes: lowest eigenvalue 0.242 Ha
+[PASS] every minimum in a field is converged: largest projected gradient 8.3e-10
+[PASS] linear response and direct minimisation agree: ratio per axis [0.996 0.995 0.995]
+[PASS] the network's response is linear at this field: xx at f: 67.216, at f/2: 67.220
+[PASS] CLAIM: the network's polarisability is more than twice the Kohn-Sham one on every axis: network / Kohn-Sham: xx 2.70, yy 3.01, zz 2.62; mean polarisability 61.21 against 21.73 a.u.
+[PASS] control: the response to a bump on a bond is right: network / Kohn-Sham 1.000 on the bond; not scored, on a hydrogen: 0.92 for a repulsive bump of 0.01 Ha, 0.92 for an attractive one
+[PASS] with only the 50 softest exact modes free the network agrees with the exact Hessian: network / exact per axis: [0.914 0.967 1.002]
+[PASS] the exact response matrix with all modes free gives the Kohn-Sham polarisability: response matrix / Kohn-Sham runs: [0.977 0.991 1.011]
+[PASS] the package's own optimiser gives the same excess: network / Kohn-Sham along x: 2.70 (direct minimisation here: 2.70)
+--- 12 of 12 checks passed
+=== V8 field response [gdb_14] ===
+[PASS] dipole integrals of the density basis: analytic against grid: largest relative difference 6.3e-05
+[PASS] the fitted densities give the Kohn-Sham polarisability: largest difference 0.16%
+[PASS] Kohn-Sham response is linear at this field: xx at f = 0.001: 25.9936, at f/2: 25.9934
+[PASS] the network's Hessian plus J is positive on electron-conserving changes: lowest eigenvalue 0.215 Ha
+[PASS] every minimum in a field is converged: largest projected gradient 8.5e-10
+[PASS] linear response and direct minimisation agree: ratio per axis [1.005 1.    1.005]
+[PASS] the network's response is linear at this field: xx at f: 79.564, at f/2: 79.593
+[PASS] CLAIM: the network's polarisability is more than twice the Kohn-Sham one on every axis: network / Kohn-Sham: xx 3.06, yy 3.81, zz 3.06; mean polarisability 94.69 against 28.35 a.u.
+[PASS] control: the response to a bump on a bond is right: network / Kohn-Sham 1.074 on the bond; not scored, on a hydrogen: 1.32 for a repulsive bump of 0.01 Ha, 4.93 for an attractive one
+[PASS] with only the 50 softest exact modes free the network agrees with the exact Hessian: network / exact per axis: [1.178 1.112 1.144]
+[PASS] the exact response matrix with all modes free gives the Kohn-Sham polarisability: response matrix / Kohn-Sham runs: [0.998 0.994 0.996]
+[PASS] the package's own optimiser gives the same excess: network / Kohn-Sham along x: 3.06 (direct minimisation here: 3.06)
+--- 12 of 12 checks passed
+=== V8 field response [gdb_15] ===
+[PASS] dipole integrals of the density basis: analytic against grid: largest relative difference 4.3e-05
+[PASS] the fitted densities give the Kohn-Sham polarisability: largest difference 0.19%
+[PASS] Kohn-Sham response is linear at this field: xx at f = 0.001: 26.9640, at f/2: 26.9639
+[PASS] the network's Hessian plus J is positive on electron-conserving changes: lowest eigenvalue 0.177 Ha
+[PASS] every minimum in a field is converged: largest projected gradient 9.5e-10
+[PASS] linear response and direct minimisation agree: ratio per axis [1.023 1.007 1.012]
+[PASS] the network's response is linear at this field: xx at f: 82.693, at f/2: 82.791
+[PASS] CLAIM: the network's polarisability is more than twice the Kohn-Sham one on every axis: network / Kohn-Sham: xx 3.07, yy 3.59, zz 3.20; mean polarisability 95.84 against 29.02 a.u.
+[PASS] control: the response to a bump on a bond is right: network / Kohn-Sham 1.105 on the bond; not scored, on a hydrogen: 1.43 for a repulsive bump of 0.01 Ha, 1.99 for an attractive one
+[FAIL] with only the 50 softest exact modes free the network agrees with the exact Hessian: network / exact per axis: [1.401 1.227 1.292]
+[PASS] the exact response matrix with all modes free gives the Kohn-Sham polarisability: response matrix / Kohn-Sham runs: [1.005 1.    1.001]
+[PASS] the package's own optimiser gives the same excess: network / Kohn-Sham along x: 3.07 (direct minimisation here: 3.07)
+--- 11 of 12 checks passed

@@ -1,0 +1,37 @@
+name: reproduce one molecule
+
+# Started by hand. Installs everything from scratch, downloads the released checkpoint, runs the quick tests on one molecule
+# and compares the numbers with the ones stored in results/.
+on:
+  workflow_dispatch:
+    inputs:
+      molecule:
+        description: A molecule from geometries/
+        default: gdb_14
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MOLECULE: ${{ inputs.molecule }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Download the QM9 checkpoint and the statistics for the starting guess (what mldft_setup does)
+        run: |
+          python - <<'EOF'
+          from pathlib import Path
+          from mldft.api.setup import REPO_ID, download_dataset_statistics, download_model
+          download_model("trained-on-qm9", REPO_ID, Path.home() / "dft_models")
+          download_dataset_statistics(REPO_ID, Path.home() / "dft_data")
+          EOF
+      - run: cp -r results stored
+      - run: python -m probe.run --quick "$MOLECULE"
+      - run: python -m tests.compare_reports "stored/reports/$MOLECULE.json" "results/reports/$MOLECULE.json"

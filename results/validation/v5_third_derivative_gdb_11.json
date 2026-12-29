@@ -1,0 +1,77 @@
+{
+ "title": "V5 third derivative [gdb_11]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "exact mixed value: three orderings agree",
+   "passed": true,
+   "detail": "mean -5.2926e-08, spread 0.175%"
+  },
+  {
+   "check": "exact mixed value: fitted and unfitted agree",
+   "passed": true,
+   "detail": "difference 0.01%"
+  },
+  {
+   "check": "one probe, second order: total energies against density route",
+   "passed": true,
+   "detail": "from energies -5.646072e-04, from densities -5.646009e-04, fitted -5.646433e-04"
+  },
+  {
+   "check": "one probe, third order: total energies against density route",
+   "passed": true,
+   "detail": "from energies 3.9079e-06, from densities 3.9081e-06, fitted 3.9064e-06"
+  },
+  {
+   "check": "network's second-order energy along a real response",
+   "passed": true,
+   "detail": "network / exact = 0.990"
+  },
+  {
+   "check": "network's mixed value is stable with step size",
+   "passed": true,
+   "detail": "9.3532e-07 (h = 0.05), 9.3298e-07 (h = 0.01)"
+  },
+  {
+   "check": "network's mixed value: Hessian route and energies-only route agree",
+   "passed": true,
+   "detail": "from energies 1.0051e-06 (h = 0.2), 9.5169e-07 (h = 0.1)"
+  },
+  {
+   "check": "CLAIM: along one real response the network's third derivative is not the exact one",
+   "passed": true,
+   "detail": "network -6.9023e-06 (-6.9110e-06 at h = 0.05), exact 3.9064e-06, network / exact = -1.8"
+  }
+ ],
+ "numbers": {
+  "mixed": {
+   "exact": -5.292632613090753e-08,
+   "exact_orderings": {
+    "u_C . d2p_AB": -5.29596494757891e-08,
+    "u_B . d2p_AC": -5.295251597837521e-08,
+    "u_A . d2p_BC": -5.286681293855826e-08
+   },
+   "exact_unfitted": {
+    "tr(V_C d2D_AB)": -5.2943852252664164e-08,
+    "tr(V_B d2D_AC)": -5.2928230820595126e-08,
+    "tr(V_A d2D_BC)": -5.292986070714939e-08
+   },
+   "network": 9.32979047705926e-07,
+   "network_h_0.05": 9.353248438316017e-07,
+   "network_from_energies": {
+    "0.2": 1.005132421738608e-06,
+    "0.1": 9.516867294223628e-07
+   },
+   "thomas_fermi": 1.4687958813944987e-08
+  },
+  "one_response": {
+   "exact": 3.906410759765777e-06,
+   "exact_from_energies": 3.907894424060032e-06,
+   "exact_from_densities": 3.908058368066994e-06,
+   "network": -6.902300616865043e-06,
+   "network_h_0.05": -6.91101587684543e-06,
+   "ratio": -1.766916241362927
+  },
+  "second_order_ratio": 0.9904351409133775
+ }
+}

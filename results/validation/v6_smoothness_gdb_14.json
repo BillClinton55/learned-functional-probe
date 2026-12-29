@@ -1,0 +1,110 @@
+{
+ "title": "V6 smoothness and automatic differentiation [gdb_14]",
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "no ReLU-type activation in the loaded network",
+   "passed": true,
+   "detail": "activations found: {'SiLU': 3, 'GELU': 11}; layer norms: 8"
+  },
+  {
+   "check": "no kinks along the real density response",
+   "passed": true,
+   "detail": "ratio of second differences over 157 points of the window -0.02 to +0.02: lowest 3.713, median 3.996, highest 4.246 (smooth: 4); the curvature itself runs from 0.62 to 2.58, 1.63 at the ground state"
+  },
+  {
+   "check": "first derivative along the real density response: energies against automatic",
+   "passed": true,
+   "detail": "-5.54781598e+00 against -5.54781598e+00 (|gradient| = 21.07)"
+  },
+  {
+   "check": "second derivative along the real density response: energies against automatic",
+   "passed": true,
+   "detail": "1.62580189 against 1.62580124"
+  },
+  {
+   "check": "third derivative along the real density response: three numerical routes agree",
+   "passed": true,
+   "detail": "from energies -48.06839, from gradients -48.07171, from Hessians -48.03303"
+  },
+  {
+   "check": "no kinks along the random direction",
+   "passed": true,
+   "detail": "ratio of second differences over 157 points of the window -0.02 to +0.02: lowest 3.792, median 4.000, highest 4.083 (smooth: 4); the curvature itself runs from 30.50 to 113.24, 30.50 at the ground state"
+  },
+  {
+   "check": "first derivative along the random direction: energies against automatic",
+   "passed": true,
+   "detail": "4.41702265e-01 against 4.41702265e-01 (|gradient| = 21.07)"
+  },
+  {
+   "check": "second derivative along the random direction: energies against automatic",
+   "passed": true,
+   "detail": "30.49869213 against 30.49869193"
+  },
+  {
+   "check": "third derivative along the random direction: three numerical routes agree",
+   "passed": true,
+   "detail": "from energies 23.36105, from gradients 23.35717, from Hessians 23.37121"
+  },
+  {
+   "check": "minimal test: PyTorch's built-in layer norm is wrong at third order",
+   "passed": true,
+   "detail": "built-in: nested 0.027425 against numerical 0.028944; basic operations: nested 0.028944 against numerical 0.028944 (torch 2.4.1+cpu)"
+  }
+ ],
+ "numbers": {
+  "directions": {
+   "real density response": {
+    "kink_ratio_lowest": 3.7132691462025016,
+    "kink_ratio_highest": 4.245598961392224,
+    "first": [
+     -5.547815980075181,
+     -5.547815979545149
+    ],
+    "second": [
+     1.6258018907440903,
+     1.6258012411753455
+    ],
+    "third_numerical": {
+     "energies": -48.06838660442736,
+     "gradients": -48.07170633351158,
+     "Hessians": -48.033025927532336
+    },
+    "third_nested": -47.89809447077594,
+    "third_nested_relative_error": 0.003321253343976548
+   },
+   "random direction": {
+    "kink_ratio_lowest": 3.7918477152059293,
+    "kink_ratio_highest": 4.08337040535077,
+    "first": [
+     0.4417022648889694,
+     0.44170226520010286
+    ],
+    "second": [
+     30.498692126457172,
+     30.498691929521865
+    ],
+    "third_numerical": {
+     "energies": 23.36105353606399,
+     "gradients": 23.357170328678716,
+     "Hessians": 23.37121021624
+    },
+    "third_nested": 23.177819667833276,
+    "third_nested_relative_error": 0.007932366479667908
+   }
+  },
+  "layer_norm_test": {
+   "built-in layer norm": [
+    0.027425259174105807,
+    0.028944209876091694,
+    0.05247856854577887
+   ],
+   "layer norm from basic operations": [
+    0.028944309140920846,
+    0.02894375884798794,
+    1.9012490250340114e-05
+   ]
+  }
+ }
+}

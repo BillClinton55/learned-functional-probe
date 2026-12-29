@@ -1,0 +1,23 @@
+# The versions the results in this repository were made with: Python 3.11, Linux, CPU only.
+--extra-index-url https://download.pytorch.org/whl/cpu
+--find-links https://data.pyg.org/whl/torch-2.4.1+cpu.html
+
+# The authors' package. It pins torch 2.4.1, torch-geometric 2.6.1 and pyscf 2.4.0 itself.
+mldft==0.0.2
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+torchaudio==2.4.1+cpu
+torch-geometric==2.6.1
+pyscf==2.4.0
+
+# mldft also needs these four but does not install them (see the installation notes of the package).
+torch-scatter==2.1.2+pt24cpu
+torch-sparse==0.6.18+pt24cpu
+torch-cluster==1.6.3+pt24cpu
+tensorframes @ git+https://github.com/sciai-lab/tensor_frames.git@cd1addfd3c82a47095c9961ab999dcabfab4c21d
+
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+rdkit==2026.9.2
+matplotlib==3.11.2
