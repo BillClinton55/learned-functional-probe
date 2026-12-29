@@ -97,7 +97,7 @@ example [ethanol](results/reports/gdb_14.md):
 ```bash
 python -m probe.run gdb_14             # one molecule: eight tests, one report
 python -m probe.run --quick my.xyz     # your own geometry, without the two slow tests
-python -m probe.library                # can the learned part be written down as a library of atoms?
+python -m probe.library                # can a library of atoms replace the learned part?
 python -m probe.collect                # one table over the 33 molecules used here
 ```
 
@@ -153,7 +153,8 @@ mldft_setup
 python -m probe.run --set all --quick && python -m probe.run gdb_12 gdb_14 gdb_15
 python -m probe.library && python -m probe.collect
 bash validation/run_all.sh
-python -m studies.extra_minima && python -m studies.small_molecules && python -m studies.polarisability_basis
+python -m studies.extra_minima && python -m studies.polarisability_basis
+python -m studies.small_molecules
 python figures/make_figures.py
 python -m unittest
 ```
